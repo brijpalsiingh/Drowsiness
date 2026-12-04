@@ -1,0 +1,10 @@
+# Install with a fresh 64-bit Python 3.11 environment.
+# PyTorch/torchvision must be installed as a compatible pair (see README).
+mediapipe>=1.2,<1.3
+opencv-python>=4.8,<5
+numpy>=1.26,<3
+Pillow>=10,<13
+matplotlib>=3.8,<4
+scikit-learn>=1.4,<2
+torch>=2.3
+torchvision>=0.18
